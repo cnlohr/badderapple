@@ -60,7 +60,7 @@ const uint8_t ssd1306_init_array[] =
 	0xDA, 0x12, // Set COM pins hardware configuration
 	0x81, 0xff, // Contrast control
 	0xD9, 0xf2, // Set Pre-Charge Period  (Not used on previous version) -- recommended to be 0x22, but 0xf2 looks brighter.
-	0xDB, 0x10, // Set VCOMH Deselect Level
+	0xDB, 0x20, // Set VCOMH Deselect Level
 	0xA4, // Entire display on (a5)/off(a4)
 	0xA6, // Normal (a6)/inverse (a7)
 	0x8D, 0x14, // Set Charge Pump
